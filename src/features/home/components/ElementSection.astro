@@ -6,6 +6,6 @@ interface Props {
 const { isMorteElement } = Astro.props
 ---
 
-<section class={`w-full items-center flex mt-10 p-3 ${isMorteElement ? "justify-end" : ""}`}>
+<section class={`w-full flex flex-col lg:flex-row items-center gap-6 mt-10 px-4 py-3 sm:px-8 [&>img]:order-first lg:[&>img]:order-none ${isMorteElement ? "lg:justify-end" : ""}`}>
     <slot />
 </section>

@@ -7,7 +7,15 @@ interface Props {
 const { question, response } = Astro.props
 ---
 
-<div class="border-2 rounded-md w-full h-screen max-h-[25vh] lg:max-w-[75vh] border-[#7F00FF] text-white p-3">
-    <h1 class="lg:text-2xl text-[18px] font-semibold text-center mb-3 underline">{question}</h1>
-    <p class="text-sm">{response}</p>
-</div>
+<article class="relative flex flex-col gap-3 overflow-hidden rounded-xl border border-[#7F00FF]/40 bg-[#111C3A] from-[#1a1030]  p-5 sm:p-6 text-white">
+    <span aria-hidden="true" class="absolute inset-y-0 left-0 w-1 bg-gradient-to-b bg-[#7F00FF]"></span>
+
+    <h2 class="text-base sm:text-lg lg:text-xl font-semibold leading-snug break-words">
+        {question}
+    </h2>
+
+
+    <p class="text-sm sm:text-base leading-relaxed text-neutral-300 break-words">
+        {response}
+    </p>
+</article>

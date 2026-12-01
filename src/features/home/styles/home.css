@@ -45,48 +45,50 @@ drop-shadow(0 0 2rem #000000)
 drop-shadow(0 0 3rem #000000);
 }
 
-.medoSombra:hover, .conhecimentoSombra:hover, .energiaSombra:hover, .sangueSombra:hover, .morteSombra:hover {
-    transform: scale(1.1);
-}
+@media (hover: hover) {
+    .medoSombra:hover, .conhecimentoSombra:hover, .energiaSombra:hover, .sangueSombra:hover, .morteSombra:hover {
+        transform: scale(1.1);
+    }
 
-.medoSombra:hover {
-filter: 
-drop-shadow(0 0 2em #61dafbaa)
-drop-shadow(0 0 2.5em #61dafbaa)
-drop-shadow(0 0 2.5em #61dafbaa)
-drop-shadow(0 0 3em #61dafbaa);
-}
+    .medoSombra:hover {
+    filter: 
+    drop-shadow(0 0 2em #61dafbaa)
+    drop-shadow(0 0 2.5em #61dafbaa)
+    drop-shadow(0 0 2.5em #61dafbaa)
+    drop-shadow(0 0 3em #61dafbaa);
+    }
 
-.conhecimentoSombra:hover {
-filter: 
-drop-shadow(0 0 1em #FFD700)
-drop-shadow(0 0 1em #FFD700)
-drop-shadow(0 0 1em #FFD700)
-drop-shadow(0 0 2em #FFD700);
-}
+    .conhecimentoSombra:hover {
+    filter: 
+    drop-shadow(0 0 1em #FFD700)
+    drop-shadow(0 0 1em #FFD700)
+    drop-shadow(0 0 1em #FFD700)
+    drop-shadow(0 0 2em #FFD700);
+    }
 
-.energiaSombra:hover {
-filter: 
-drop-shadow(0 0 3em #7F00FF)
-drop-shadow(0 0 3em #7F00FF)
-drop-shadow(0 0 3em #7F00FF)
-drop-shadow(0 0 3em #7F00FF);
-}
+    .energiaSombra:hover {
+    filter: 
+    drop-shadow(0 0 3em #7F00FF)
+    drop-shadow(0 0 3em #7F00FF)
+    drop-shadow(0 0 3em #7F00FF)
+    drop-shadow(0 0 3em #7F00FF);
+    }
 
-.sangueSombra:hover {
-filter: 
-drop-shadow(0 0 2rem #ff0000)
-drop-shadow(0 0 2.5rem #ff0000)
-drop-shadow(0 0 3rem #ff0000)
-drop-shadow(0 0 3rem #ff0000);
-}
+    .sangueSombra:hover {
+    filter: 
+    drop-shadow(0 0 2rem #ff0000)
+    drop-shadow(0 0 2.5rem #ff0000)
+    drop-shadow(0 0 3rem #ff0000)
+    drop-shadow(0 0 3rem #ff0000);
+    }
 
-.morteSombra:hover {
-filter: 
-drop-shadow(0 0 2rem #000000)
-drop-shadow(0 0 3rem #000000)
-drop-shadow(0 0 3rem #000000)
-drop-shadow(0 0 3rem #000000);
+    .morteSombra:hover {
+    filter: 
+    drop-shadow(0 0 2rem #000000)
+    drop-shadow(0 0 3rem #000000)
+    drop-shadow(0 0 3rem #000000)
+    drop-shadow(0 0 3rem #000000);
+    }
 }
 
 .simboloMaior {
@@ -123,13 +125,15 @@ drop-shadow(0 0 3rem #000000);
 }
 
 .botoesInicioResponsivo {
-    @apply md:max-h-[20vh] md:max-w-[20vh] lg:max-w-[30vh] max-w-[20vh] lg:text-base text-sm text-center
+    @apply lg:text-base text-sm text-center whitespace-nowrap
 }
 
 .elementoResponsivo {
-    @apply lg:max-w-65 lg:max-h-65 max-w-30 max-h-30
+    @apply lg:max-w-65 lg:max-h-65 max-w-40 max-h-40 shrink-0
 }
 
-.botaoSimboloMaior:hover {
-    transform: scale(1.1);
+@media (hover: hover) {
+    .botaoSimboloMaior:hover {
+        transform: scale(1.1);
+    }
 }
