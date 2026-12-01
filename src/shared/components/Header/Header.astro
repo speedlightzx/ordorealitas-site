@@ -1,15 +1,47 @@
-<header class="z-20 flex w-full justify-between gap-15 p-2 pl-3 pr-15 border-b-2 border-amber-300 bg-black font-semibold text-white">
-    <div>
-        <a href="/" class="text-sm font-bold lg:text-lg flex items-center">
-        <img src="medo.png" alt="Elemento Medo"
-        class="max-w-12 max-h-12"/>
-        Ordo Realitas
+<header class="relative z-20 w-full border-b-2 border-amber-300 bg-black font-semibold text-white">
+    <div class="flex items-center justify-between gap-4 px-3 py-2 md:px-8 lg:px-15">
+        <a href="/" class="flex shrink-0 items-center text-sm font-bold lg:text-lg">
+            <img src="medo.png" alt="Elemento Medo" class="h-12 w-12 object-contain"/>
+            Ordo Realitas
         </a>
+
+        { /* navegação desktop */ }
+        <nav class="hidden items-center gap-x-10 md:flex">
+            <a href="/faq" class="navItem">FAQ</a>
+            <a href="https://discord.gg/nx4P9PaNCm" target="_blank" class="navItem">Servidor de Suporte</a>
+            <a href="/comandos" class="navItem">Comandos</a>
+        </nav>
+
+        { /* botão do menu mobile */ }
+        <button
+            id="menuButton"
+            type="button"
+            class="rounded-md p-2 md:hidden"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
     </div>
-    
-    <div class="flex gap-x-10 items-center">
-        <a href="faq" class="navItem textoResponsivo">FAQ</a>
-        <a href="https://discord.gg/nx4P9PaNCm" target="_blank" class="navItem textoResponsivo">Servidor de Suporte</a>
-        <a href="comandos" class="navItem textoResponsivo">Comandos</a>
-    </div>
+
+    { /* navegação mobile */ }
+    <nav id="mobileMenu" hidden class="flex flex-col border-t border-neutral-800 px-3 pb-2 md:hidden">
+        <a href="/faq" class="navItem py-3">FAQ</a>
+        <a href="https://discord.gg/nx4P9PaNCm" target="_blank" class="navItem py-3">Servidor de Suporte</a>
+        <a href="/comandos" class="navItem py-3">Comandos</a>
+    </nav>
 </header>
+
+<script>
+    const menuButton = document.getElementById('menuButton')!
+    const mobileMenu = document.getElementById('mobileMenu')!
+
+    menuButton.addEventListener('click', () => {
+        const aberto = mobileMenu.hidden
+        mobileMenu.hidden = !aberto
+        menuButton.setAttribute('aria-expanded', String(aberto))
+        menuButton.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu')
+    })
+</script>

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
 .opcaoComando {
-    @apply h-15 justify-center flex items-center hover:bg-[#ff0000] transition duration-250 rounded-md
+    @apply h-12 lg:h-15 px-2 text-sm sm:text-base justify-center flex items-center transition duration-250 rounded-md cursor-pointer select-none
+}
+
+@media (hover: hover) {
+    .opcaoComando:hover {
+        background-color: #ff0000;
+    }
 }

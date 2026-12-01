@@ -5,14 +5,16 @@
 }
 
 .textoResponsivo {
-    @apply text-xs md:text-base
+    @apply text-sm md:text-base
 }
 
 .navItem {
     @apply transition duration-200
 }
 
-.navItem:hover {
-    transform: scale(1.1);
-    @apply underline text-amber-300
+@media (hover: hover) {
+    .navItem:hover {
+        /* transform: scale(1.1); */
+        @apply underline text-amber-300 md:scale-110 transform
+    }
 }
