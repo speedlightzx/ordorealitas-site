@@ -1,5 +1,5 @@
 <div class="w-full min-h-screen bg-neutral-800 px-4 py-6">
-    <h1 class="w-full text-center text-[#E0CBFF] underline text-xl md:text-2xl font-semibold">Última atualização: 12/02/2026</h1>
+    <h1 class="w-full text-center text-[#E0CBFF] underline text-xl md:text-2xl font-semibold">Última atualização: 06/12/2026</h1>
 
     <div class="mx-auto mt-5 flex w-full max-w-6xl flex-col lg:flex-row lg:items-start gap-10">
         <section class="flex w-full lg:w-1/2 flex-col items-center">
@@ -7,21 +7,23 @@
             <div class="w-full lg:max-h-[80vh] lg:overflow-y-auto shadow-md rounded-md border-[#FFD700] border-l-4 text-white p-3">
                 <p class="whitespace-pre-wrap break-words text-sm">
                     {`
-[+] Novo botão adicionado nos combates: Habilidades.
-[+] Agora é possível stackar itens utilizáveis.
-[+] Adicionado itens amaldiçoados(armas e armaduras).
-[+] Novos pergaminhos amaldiçoados: Pergaminho Amaldiçoador de Armas e Pergaminho Amaldiçoador de Proteções.
-[+] Novo item: Bandagem.
-[+] Novo item: Kit Médico.
-[+] Maldições de armas adicionadas: Antielemento, Senciente, Repulsora, Energética, Erosiva, Lancinante e Sanguinária.
-[+] Maldições de proteções adicionadas: Abascanta, Cinética, Voltaica, Repulsiva, Regenerativa.
-[+] Novo equipável: Escudo.
-[+] Novo ritual: Armadura de Sangue ★.
-[+] Novo ritual: Fortalecimento Sensorial ★.
-[+] Novo ritual: Descarnar ★★★.
-[+] Novo ritual: Ferver Sangue ★★★.
-[+] Novo ritual: Troca Justa ★★.
-[+] Novo comando: /ajuda.
+[+] Novo comando adicionado: /raid.
+     ^-> Novo modo de jogo mais desafiador que permite jogar com outras pessoas, cada raid pode conter uma mecânica especial única.
+[+] Nova raid adicionada: Acampamento Lua da Benquerença.
+     ^-> Permite até 3 jogadores simultâneamente.
+     ^-> Mais assassinos podem vir com o passar do tempo...
+[+] Adicionado modo multiplayer.
+[+] Adicionado novo botão no modo multiplayer: Alterar alvo.
+[+] Novo sistema de ordem de iniciativa.
+[+] Novos inimigos adicionados.
+[+] Certos rituais e habilidades podem interagir com outros jogadores no multijogador.
+     ^-> Rituais e habilidades de cura podem curar outros jogadores. Também podem saber da condição de vida se for treinando em Medicina.
+[+] Novas armas adicionadas.
+[+] Novas habilidades adicionadas.
+[+] Novas proteções adicionadas.
+[+] Novos rituais adicionados.
+[+] /loja agora mostra um menu de compra para facilitar a compra dos itens.
+[+] Adicionado rituais de dano em área.
                     `.trim()}
                 </p>
             </div>
@@ -32,22 +34,32 @@
                     <div class="w-full lg:max-h-[80vh] lg:overflow-y-auto shadow-md rounded-md border-[#FFD700] border-l-4 text-white p-3">
                 <p class="whitespace-pre-wrap break-words text-sm">
                     {`
-[~] Alterado as recompensas do /vote: Lâmina Femoral,  Mini Gun, Pergaminho1, Pergaminho2, Pergaminho Amaldiçoador de Armas e Pergaminho Amaldiçoador de Proteções
-[~] Alterado o visual de alguns comandos.
-[~] Agora os rituais são categorizados pelo elemento escolhido.
-[~] Agora o revidar pode contra atacar dando dano elemental.
-[~] Agora o /eitem mostra a raridade dos itens e um emoji de acordo com o tipo do item.
-[~] Agora o /roll também mostra a rolagem de dados feita.
-[~] Agora o /missoes mostra quanto tempo falta para resetar as missões.
-[~] Aumentado a chance de spawn do Cultista Lunático e Enpap-X.
-[+] Aumentado a chance de drop do Pergaminho3 na dungeon dos cultistas e na dungeon tier 3.
-[+] Aumentado a chance de drop dos treinos veteranos de perícia na dungeon dos cultistas e na dungeon tier 3.
-[+] Aumentado a chance de drop da Corrente do Condenado Eterno.
-[+] Aumentada a vida do ritual de Tela de Ruído: 40->50.
-[-] Aumentado o dano de um dos ataques do Enpap-X.
-[-] Aumentado a DT dos testes de fortitude do Enpap-X: 15->20.
-[-] Reduzido o buff de dano do Enpap-X: 10->1.
-[-] Reduzido o dano de todos os ataques da Múmia Xipófaga.
+[+] Reduzido o custo de PE da habilidade de trilha Força Opressora: 12->8.
+[+] Reduzido o custo de PE da habilidade de trilha Revidar: 12->10.
+[+] Reduzido o custo de PE da habilidade de trilha Paramédico: 14->12.
+[+] Reduzido o custo de PE da habilidade de trilha Equipe de Trauma: 12->10.
+[+] Aumentada a cura do Kit Médico: 6d6->8d8
+[~] Todos os rituais agora precisam de dois turnos para conjurar:
+    ^-> Turno 1: O jogador desenha o símbolo do elemento do ritual selecionado
+    ^-> Turno 2: O jogador conjura o ritual se passar na DT.
+[~] Agora é necessário realizar um teste de ocultismo para conjurar rituais.
+    ^-> Rituais de círculo 1 não precisam realizar esse teste.
+    ^-> Rituais de círculo 2 tem DT 15, 3 círculo DT 20 e 4 círculo DT 25.
+[~] Cinerária agora fica ativo por apenas 3 turnos.
+[~] Aumentado o preço de compra e venda do Kit Médico: compra: 1000->1200 e venda: 500->600
+[~] Alterada a descrição da Bandagem. ( estava mostrando a rolagem de dados errada )
+[~] Corrigido o bug de curar toda a vida do Paramédico.
+[~] Corrigido o bug de aparecer todos os encantamentos do inventário no botão de habilidades.
+[~] A loja agora mostra quanto tempo falta para trocar os itens.
+[~] Sangue vivo agora é ativado no turno de ataque ao invés do turno de defesa.
+[~] Rejeitar Névoa funciona corretamente com todos os rituais agora.
+[~] Corrigido diversos erros pequenos.
+[~] Agora os rituais dão apenas 2 de defesa/esquiva se a defesa/esquiva atual for maior ou igual a 30.
+[~] Dano multiplicador de elemento contra elemento fraco foi reduzido: 2->1.5
+[~] Deflagração de Energia agora causa dano em área.
+[-] Nerfado todos os ataques da Múmia Xipófaga.
+[-] Nerfado todos os ataques do Ciborgue.
+[-] Cultistas tem um cooldown interno para poder usar um ritual novamente.
                     `.trim()}
                 </p>
             </div>
